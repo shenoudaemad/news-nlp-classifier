@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+results/app_model.pkl
+.venv/
+data/

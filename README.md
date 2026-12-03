@@ -24,6 +24,26 @@ Most discriminative words per class (from the NB log-probabilities) are in
 space, nasa, orbit, launch, moon; `rec.sport.hockey` -> game, team, hockey,
 nhl, season.
 
+## Run the app (ready to use)
+
+Paste any text and get the predicted newsgroup topic with probabilities. First launch downloads 20 Newsgroups and trains (about a minute), then it is cached.
+
+```bash
+git clone https://github.com/shenoudaemad/news-nlp-classifier
+cd news-nlp-classifier
+./run_app.sh          # Windows: double-click run_app.bat
+```
+
+That creates a virtualenv, installs the requirements and starts the app. Open the printed
+address (usually http://127.0.0.1:7860) in your browser. Or do it by hand:
+
+```bash
+pip install -r requirements.txt
+python app.py
+```
+
+Needs Python 3.9+. The app is a [Gradio](https://gradio.app) UI in [`app.py`](app.py).
+
 ## Usage
 
 ```bash
