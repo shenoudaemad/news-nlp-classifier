@@ -1,0 +1,8 @@
+{
+  "scratch_tfidf_scratch_nb": 0.6802,
+  "sklearn_nb_same_features": 0.6802,
+  "sklearn_tfidf_logreg": 0.6719,
+  "n_train": 11314,
+  "n_test": 7532,
+  "vocab": 24129
+}
